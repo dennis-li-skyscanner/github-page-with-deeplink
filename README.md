@@ -3,3 +3,5 @@
 [skyscanner://flightsdayview](skyscanner://flightsdayview)
 
 [https://www.skyscanner.net/getdrops](https://www.skyscanner.net/getdrops)
+
+[https://www.skyscanner.net/transport/flights/edi/lhr](https://www.skyscanner.net/transport/flights/edi/lhr)
